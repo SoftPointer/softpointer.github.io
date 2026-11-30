@@ -1596,3 +1596,17 @@ body {
         min-height: 0 !important;
     }
 }
+
+/* Keep concept illustrations and their labels visible at every screen width. */
+.minimal-publication__image.minimal-publication__image--concept,
+.minimal-publication__image.minimal-publication__image--concept img {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+}
+
+@media screen and (max-width: 760px) {
+    .minimal-publication__image.minimal-publication__image--concept {
+        flex-basis: auto !important;
+    }
+}
