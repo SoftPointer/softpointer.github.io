@@ -1596,3 +1596,17 @@ body {
         min-height: 0 !important;
     }
 }
+
+/* Wide method figures retain their full content without letterboxing. */
+.minimal-publication__image.minimal-publication__image--natural,
+.minimal-publication__image.minimal-publication__image--natural img {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+}
+
+@media screen and (max-width: 760px) {
+    .minimal-publication__image.minimal-publication__image--natural {
+        flex-basis: auto !important;
+    }
+}
