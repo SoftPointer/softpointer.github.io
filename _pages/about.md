@@ -48,4 +48,4 @@ ICML, NeurIPS, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP
 
 #### Journal Reviewer
 
-TPAMI, ACM Computing Surveys (CSUR), TITS, TGRS, TMM, TOMM
+TPAMI, CSUR, TITS, TGRS, TMM, TOMM
