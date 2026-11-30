@@ -60,9 +60,11 @@
     </li>
 
     <li class="minimal-publication selected-pub" data-paper-kind="selected">
-      <div class="minimal-publication__image minimal-publication__image--natural">
-        <!-- Figure 3: TFSD overview. -->
-        <img src="{{ base_path }}/images/tfsd.png" width="1240" height="525" alt="TFSD framework: temporal factor learning, teacher correction in factor space, and on-policy self-distillation">
+      <div class="minimal-publication__image">
+        <!-- Original Figure 3 plus TFSD output frames from Figure 1. -->
+        <a href="{{ base_path }}/images/tfsd.png" aria-label="View the complete original TFSD method figure">
+          <img src="{{ base_path }}/images/tfsd-overview.svg" width="1240" height="830" alt="Original TFSD method diagram with multi-turn editing results at turns 4, 7 and 10">
+        </a>
       </div>
       <div class="minimal-publication__content">
         <h3>Temporal Factor Self-Distillation for Multi-Turn Video Editing</h3>
