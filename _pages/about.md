@@ -26,9 +26,7 @@ Hi 👋, I'm Peiyuan Zhu, a second-year PhD student in Machine Learning Departme
 
 ## Research
 
-My research interests lie at the intersection of Computer Vision, Machine Learning, and Trustworthy AI, with a particular emphasis on temporal **explainability** and **controllability** with provable **causal representations**. On the application side, I have developed representation learning methods for sequential data, including video, text, and trajectory.
-
-I am currently interested in **any-time controllable video generation/editing and world models**, with the goal of understanding and controlling the latent cognitive processes in a principled way.
+My research explores how AI can **understand, simulate, and interact with dynamic worlds**. My work spans **causal representation learning, video understanding and generation, and world modeling**, with a particular interest in how models capture the mechanisms of change and the effects of interventions.
 
 If you share similar interests or want to discuss ideas, feel free to connect.
 
