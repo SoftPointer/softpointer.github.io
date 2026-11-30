@@ -123,72 +123,49 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
-/* Mid-push inspired academic homepage refresh.
-   Palette: ink green on white (light) / ink green-black (dark). */
+/* Mid-push inspired academic homepage refresh. */
 :root {
-    --global-bg-color: #ffffff;
-    --global-footer-bg-color: #ffffff;
-    --global-border-color: #e5e8e4;
-    --global-dark-border-color: #d3d8d2;
-    --global-code-background-color: #f3f5f2;
-    --global-code-text-color: #2c322e;
-    --global-link-color: #1e4c3e;
-    --global-link-color-hover: #133529;
-    --global-link-color-visited: #1e4c3e;
-    --global-masthead-link-color: #4a504c;
-    --global-masthead-link-color-hover: #1e4c3e;
-    --global-text-color: #434944;
-    --global-text-color-light: #727873;
-    --homepage-accent-color: #1e4c3e;
-    --homepage-bg-color: #ffffff;
+    --global-bg-color: #fcfbf9;
+    --global-footer-bg-color: #fcfbf9;
+    --global-border-color: #e6e0d8;
+    --global-dark-border-color: #d8d0c5;
+    --global-code-background-color: #f7f2ea;
+    --global-code-text-color: #333333;
+    --global-link-color: #5a9e6f;
+    --global-link-color-hover: #4a8e5f;
+    --global-link-color-visited: #5a9e6f;
+    --global-masthead-link-color: #424242;
+    --global-masthead-link-color-hover: #5a9e6f;
+    --global-text-color: #595959;
+    --global-text-color-light: #767676;
+    --homepage-accent-color: #5a9e6f;
+    --homepage-bg-color: #fcfbf9;
     --homepage-panel-color: #ffffff;
-    --homepage-heading-color: #141e19;
-    --homepage-muted-color: #6b716c;
-    --homepage-nav-bg: rgba(255, 255, 255, 0.94);
-    --homepage-badge-bg: #1e4c3e;
-    --homepage-badge-text: #ffffff;
-    --homepage-filter-panel: #f2f4f1;
-    --homepage-ink: #1e4c3e;
-    --homepage-ink-contrast: #ffffff;
-    --homepage-highlight-color: #9a3a35;
-    --homepage-thumb-shadow: 0 1px 2px rgba(20, 30, 25, 0.10), 0 4px 14px rgba(20, 30, 25, 0.09);
+    --homepage-heading-color: #111111;
+    --homepage-muted-color: #707070;
+    --homepage-nav-bg: rgba(252, 251, 249, 0.94);
 }
 
 html[data-theme="dark"] {
-    --global-bg-color: #111714;
-    --global-footer-bg-color: #111714;
-    --global-border-color: #26302b;
-    --global-dark-border-color: #34403a;
-    --global-code-background-color: #19211d;
-    --global-code-text-color: #e2e7e3;
-    --global-link-color: #8fc0a8;
-    --global-link-color-hover: #b5d7c6;
-    --global-link-color-visited: #8fc0a8;
-    --global-masthead-link-color: #d0d6d1;
-    --global-masthead-link-color-hover: #8fc0a8;
-    --global-text-color: #d7ddd8;
-    --global-text-color-light: #a1aaa4;
-    --homepage-accent-color: #8fc0a8;
-    --homepage-bg-color: #111714;
-    --homepage-panel-color: #19211d;
-    --homepage-heading-color: #f0f3f0;
-    --homepage-muted-color: #a4ada7;
-    --homepage-nav-bg: rgba(17, 23, 20, 0.94);
-    --homepage-badge-bg: #1e4c3e;
-    --homepage-badge-text: #f0f3f0;
-    --homepage-filter-panel: #19211d;
-    --homepage-ink: #d7ddd8;
-    --homepage-ink-contrast: #111714;
-    --homepage-highlight-color: #de9f95;
-    --homepage-thumb-shadow: 0 1px 2px rgba(0, 0, 0, 0.38), 0 6px 18px rgba(0, 0, 0, 0.30);
-}
-
-::selection {
-    background: rgba(30, 76, 62, 0.18);
-}
-
-html[data-theme="dark"] ::selection {
-    background: rgba(143, 192, 168, 0.28);
+    --global-bg-color: #20212b;
+    --global-footer-bg-color: #20212b;
+    --global-border-color: #3a3c4a;
+    --global-dark-border-color: #4a4d5c;
+    --global-code-background-color: #2a2c38;
+    --global-code-text-color: #eeeeee;
+    --global-link-color: #3eb7f0;
+    --global-link-color-hover: #77cdf6;
+    --global-link-color-visited: #77cdf6;
+    --global-masthead-link-color: #dadbdf;
+    --global-masthead-link-color-hover: #3eb7f0;
+    --global-text-color: #dadbdf;
+    --global-text-color-light: #a9abb6;
+    --homepage-accent-color: #3eb7f0;
+    --homepage-bg-color: #20212b;
+    --homepage-panel-color: #262835;
+    --homepage-heading-color: #eeeff0;
+    --homepage-muted-color: #b9bbc6;
+    --homepage-nav-bg: rgba(32, 33, 43, 0.94);
 }
 
 body {
@@ -632,19 +609,23 @@ h6 {
 .minimal-publications__filters {
     margin: 28px 0 64px;
     padding: 40px;
-    background: var(--homepage-filter-panel);
+    background: #f8f9fa;
     border-radius: 12px;
+}
+
+html[data-theme="dark"] .minimal-publications__filters {
+    background: #262835;
 }
 
 .minimal-publications__filter {
     margin: 0 12px 0 0;
     padding: 13px 34px;
-    border: 1px solid var(--homepage-ink);
+    border: 3px solid #000;
     border-radius: 999px;
     background: transparent;
-    color: var(--homepage-ink);
+    color: #000;
     font-size: 18px;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
@@ -652,8 +633,19 @@ h6 {
 
 .minimal-publications__filter.is-active,
 .minimal-publications__filter:hover {
-    background: var(--homepage-ink);
-    color: var(--homepage-ink-contrast);
+    background: #000;
+    color: #fff;
+}
+
+html[data-theme="dark"] .minimal-publications__filter {
+    border-color: #dadbdf;
+    color: #dadbdf;
+}
+
+html[data-theme="dark"] .minimal-publications__filter.is-active,
+html[data-theme="dark"] .minimal-publications__filter:hover {
+    background: #dadbdf;
+    color: #20212b;
 }
 
 .minimal-publications__list {
@@ -688,7 +680,7 @@ h6 {
     overflow: hidden;
     border-radius: 6px;
     background: var(--homepage-panel-color);
-    box-shadow: var(--homepage-thumb-shadow);
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.24);
 }
 
 .minimal-publication__image img {
@@ -716,11 +708,10 @@ h6 {
     display: inline-block;
     padding: 6px 16px;
     border-radius: 4px;
-    background: var(--homepage-badge-bg);
-    color: var(--homepage-badge-text);
+    background: #166a62;
+    color: #fff;
     font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 0.02em;
+    font-weight: 800;
     line-height: 1;
 }
 
@@ -766,8 +757,8 @@ h6 {
 }
 
 .minimal-publication__highlight {
-    color: var(--homepage-highlight-color);
-    font-weight: 700;
+    color: #e84b42;
+    font-weight: 800;
 }
 
 .minimal-publication__summary {
@@ -787,7 +778,7 @@ h6 {
 
 .homepage-body .minimal-publications__filter {
     padding: 9px 22px;
-    border-width: 1px;
+    border-width: 2px;
     font-size: 14px;
 }
 
