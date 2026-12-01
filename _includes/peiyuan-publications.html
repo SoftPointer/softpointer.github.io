@@ -61,9 +61,9 @@
 
     <li class="minimal-publication selected-pub" data-paper-kind="selected">
       <div class="minimal-publication__image">
-        <!-- Compact factor notation supports the teacher-correction and student-rollout diagram. -->
-        <a href="{{ base_path }}/images/tfsd-concept.png?v=3" aria-label="View the TFSD mechanism illustration at full size">
-          <img src="{{ base_path }}/images/tfsd-concept.webp?v=3" width="768" height="512" alt="Temporal factors reveal a shared shift between reference and teacher edit; correcting teacher targets preserves the local edit and supervises the student on its own rollouts">
+        <!-- Each edited video feeds the next turn; factor correction is shown separately as training. -->
+        <a href="{{ base_path }}/images/tfsd-concept.png?v=4" aria-label="View the multi-turn video editing and TFSD training illustration at full size">
+          <img src="{{ base_path }}/images/tfsd-concept.webp?v=4" width="768" height="512" alt="Recursive video editing across three turns: recolor the car, add a flag, then recolor that flag, using each output as the next input; temporal-factor teacher correction supervises student training on its own rollouts">
         </a>
       </div>
       <div class="minimal-publication__content">
